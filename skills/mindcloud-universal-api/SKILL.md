@@ -113,6 +113,7 @@ Each endpoint links to its full docs: parameters, body, response fields, and err
 | [Get Universal Action](https://mindcloud.co/docs/api/rest/actions/get-universal-action) | GET `/v2/universal/apps/{appSlug}/actions/{actionSlug}` | Any key | Get one published action schema, including its arguments, response fields, and supported controls. |
 | [Resolve Universal Lookup](https://mindcloud.co/docs/api/rest/actions/resolve-universal-lookup) | GET `/v2/universal/apps/{appSlug}/actions/{actionSlug}/lookups/{argumentKey}` | `universal:read` | Resolve choices for one action argument, such as finding Slack channels before sending a message. |
 | [Run Universal Action](https://mindcloud.co/docs/api/rest/actions/run-universal-action) | POST `/v2/universal/apps/{appSlug}/actions/{actionSlug}/run` | `universal:read`, `universal:create`, `universal:update`, `universal:delete`: the one matching the action's operation | Run one published Universal API action through a connection. |
+| [Get Universal Export](https://mindcloud.co/docs/api/rest/actions/get-universal-export) | GET `/v2/universal/exports/{exportId}` | `universal:read` | Poll the ID returned when starting an asynchronous All Pages read. |
 
 <!-- END GENERATED ENDPOINT REFERENCE -->
 
