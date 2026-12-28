@@ -441,7 +441,7 @@ Each endpoint links to its full docs: parameters, body, response fields, and err
 
 | Endpoint | Request | Permission | What it does |
 | --- | --- | --- | --- |
-| [List Analytics Embeds](https://mindcloud.co/docs/api/rest/actions/list-analytics-embeds) | GET `/v2/analytics/embeds` | `analytics:page:view` | See the pages and panels you show on other sites, as the app's Embedded Analytics lists them: what each shows, whether it is on, its look, and where it was viewed in the last 30 days. |
+| [List Analytics Embeds](https://mindcloud.co/docs/api/rest/actions/list-analytics-embeds) | GET `/v2/analytics/embeds` | `analytics:page:view` | See the pages and panels shown on other sites from every page you can edit, whoever owns it, as the app's Embedded Analytics lists them: what each shows, whether it is on, its look, and where it was viewed in the last 30 days. |
 | [Get Analytics Embed](https://mindcloud.co/docs/api/rest/actions/get-analytics-embed) | GET `/v2/analytics/embeds/{embedId}` | `analytics:page:view` | Get one embed: what it shows, whether it is on, its look, and its views. |
 | [Create Analytics Embed](https://mindcloud.co/docs/api/rest/actions/create-analytics-embed) | POST `/v2/analytics/embeds` | `analytics:page:edit` | Show a page, or one of its panels, on another site, such as your own product or a partner portal. |
 | [Update Analytics Embed](https://mindcloud.co/docs/api/rest/actions/update-analytics-embed) | PUT `/v2/analytics/embeds/{embedId}` | `analytics:page:edit` | Rename an embed or change its look. |
