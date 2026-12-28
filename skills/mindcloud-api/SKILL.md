@@ -455,7 +455,7 @@ Each endpoint links to its full docs: parameters, body, response fields, and err
 
 | Endpoint | Request | Permission | What it does |
 | --- | --- | --- | --- |
-| [List Analytics Folders](https://mindcloud.co/docs/api/rest/actions/list-analytics-folders) | GET `/v2/analytics/folders` | `analytics:page:view` | See the folders in your Analytics sidebar: your pages and reports, and the pages others shared with you, organized as you filed them. |
+| [List Analytics Folders](https://mindcloud.co/docs/api/rest/actions/list-analytics-folders) | GET `/v2/analytics/folders` | `analytics:page:view` | See the folders in your Analytics sidebar: your pages and reports, and the pages others shared with you, organized as you filed them, in the default sections and in your own groups. |
 | [Create Analytics Folder](https://mindcloud.co/docs/api/rest/actions/create-analytics-folder) | POST `/v2/analytics/folders` | `analytics:page:edit` | Make a folder in your Analytics sidebar, at the top of Pages, Reports or Shared with me, or inside another folder. |
 | [Update Analytics Folder](https://mindcloud.co/docs/api/rest/actions/update-analytics-folder) | PUT `/v2/analytics/folders/{folderId}` | `analytics:page:edit` | Rename, move, theme or pause one of your Analytics folders. |
 | [Delete Analytics Folder](https://mindcloud.co/docs/api/rest/actions/delete-analytics-folder) | DELETE `/v2/analytics/folders/{folderId}` | `analytics:page:edit` | Delete one of your Analytics folders. |
